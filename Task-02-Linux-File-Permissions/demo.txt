@@ -1,0 +1,50 @@
+=============================================================
+                                    CLOUD REPORT
+=============================================================
+
+Name         : Cloud Infrastructure Intern
+Task         : Linux File Permissions
+Environment  : CentOS Linux on Hyper-V
+File         : demo.txt
+
+OBJECTIVE:
+
+To create Linux file with permissions and access control.
+
+IMPLEMENTATION:
+
+1. Created demo.txt file in the lab-task directory.
+2. Used chmod to configure the file permissions.
+3. Assigned permissions to owner, group, and other users.
+4. Verified permissions using ls and stat.
+
+PERMISSION DETAILS:
+
+Owner   : Read, Write, Execute (rwx) = 7
+Group   : Read, Write (rw-)          = 6
+Others  : Read (r--)                 = 4
+
+Symbolic Permission Representation : -rwxrw-r--
+Numeric Permission Representation  : 764
+
+COMMANDS USED :
+
+vi demo.txt
+cat demo.txt
+chmod 764 demo.txt
+ls -l demo.txt
+stat demo.txt
+
+OUTCOME:
+
+Linux file management, permission configuration, and access control.
+
+RESULT:
+
+Successfully configured and verified the required Linux file permissions.
+
+
+==============================================================================
+                                   END OF REPORT
+==============================================================================
+
